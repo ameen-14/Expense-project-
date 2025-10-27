@@ -1,0 +1,32 @@
+[
+    {
+        "Exp_Date": "18/10/2025",
+        "catg": "Fruits",
+        "amount": "100",
+        "desc": "apples"
+    },
+    {
+        "Exp_Date": "15/10/2025",
+        "catg": "VEg",
+        "amount": "200",
+        "desc": "Vegetables"
+    },
+    {
+        "Exp_Date": "18/10/2025",
+        "catg": "Slippers",
+        "amount": "600",
+        "desc": "Bata"
+    },
+    {
+        "Exp_Date": "17/10/2025",
+        "catg": "Medicine",
+        "amount": "120",
+        "desc": "Rollon for Headache"
+    },
+    {
+        "Exp_Date": "17/10/2025",
+        "catg": "Mariage",
+        "amount": 200,
+        "desc": "Gift"
+    }
+]
